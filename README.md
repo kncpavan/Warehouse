@@ -21,7 +21,7 @@ The system ensures that packages are only stored if there is available capacity 
 
 * **Frontend:** React.js
 * **Backend:** Node.js + Express
-* **Database:** SQLite
+* **Database:** MySQL
 
 ---
 
